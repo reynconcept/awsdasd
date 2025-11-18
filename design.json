@@ -1,0 +1,323 @@
+{
+    "meta": {
+      "name": "Samurai Forest — Mobile Design System",
+      "company": "reynconcept",
+      "version": "1.0",
+      "description": "Mobile-first design system profile for a Samurai Forest themed digital agency. Focused on green palette, subtle Japanese motifs (bamboo, brushstroke, sakura petals) and many mobile-friendly animations. Intended to be used by AI tools (e.g. Cursor) to generate consistent UI for mobile websites and previews.",
+      "author": "reynconcept",
+      "date": "2025-11-18",
+      "target": "mobile-web",
+      "notes": "No actual image binary data included. Imagery described abstractly for generative use."
+    },
+  
+    "tokens": {
+      "colors": {
+        "background": "#0F2E2A",
+        "background-dark": "#07221d",
+        "bamboo": "#2B7A6A",
+        "deep-pine": "#163B35",
+        "green-petal": "#A9E7CE",
+        "fog-mist": "#E7F3EE",
+        "steel-silver": "#C7D1CC",
+        "charcoal": "#0A0E0C",
+        "accent-glow-rgba": "rgba(39,164,121,0.14)"
+      },
+      "gradients": {
+        "hero": "linear-gradient(180deg,#0F2E2A 0%, #07221d 100%)",
+        "button": "linear-gradient(180deg, rgba(43,122,106,0.9), rgba(12,66,56,0.95))"
+      },
+      "shadows": {
+        "card": "0 10px 30px rgba(0,0,0,0.5)",
+        "elevated": "0 18px 50px rgba(0,0,0,0.6)",
+        "glow": "0 8px 30px rgba(0,0,0,0.6), 0 0 0 0 rgba(39,164,121,0.14)"
+      },
+      "radii": {
+        "pill": "999px",
+        "button": "10px",
+        "card": "12px",
+        "frame": "8px"
+      },
+      "spacings": {
+        "xs": 6,
+        "sm": 12,
+        "md": 20,
+        "lg": 28,
+        "xl": 40
+      },
+      "z-index": {
+        "bg": 0,
+        "scene": 1,
+        "petals": 4,
+        "content": 5,
+        "nav": 1000
+      }
+    },
+  
+    "typography": {
+      "mobile-first": true,
+      "fontFamilies": {
+        "display": "Noto Serif JP, serif",
+        "ui": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans JP', sans-serif"
+      },
+      "scale": {
+        "h1": { "size": "28px", "lineHeight": 1.05, "weight": 700 },
+        "h2": { "size": "20px", "lineHeight": 1.1, "weight": 700 },
+        "body": { "size": "14px", "lineHeight": 1.45, "weight": 400 },
+        "small": { "size": "12px", "lineHeight": 1.3, "weight": 400 },
+        "button": { "size": "15px", "weight": 600 }
+      },
+      "notes": "Sizes are mobile-optimized; scale up in larger breakpoints using responsive rules."
+    },
+  
+    "layout": {
+      "viewport": "mobile-first",
+      "container": { "maxWidth": 720, "padding": 20 },
+      "grid": { "columns": 4, "gutter": 12 },
+      "breakpoints": {
+        "xs": 0,
+        "sm": 360,
+        "md": 480,
+        "lg": 768
+      },
+      "mobile-usage": "Use single-column stacking for content; 2-column grid allowed for portfolio frames on md+"
+    },
+  
+    "patterns": {
+      "visual-motifs": [
+        "vertical bamboo silhouettes (soft opacity)",
+        "brushstroke dividers / accents",
+        "sakura petals (stylized, green-tinted)",
+        "fog / mist overlays",
+        "subtle washi / paper grain at low opacity"
+      ],
+      "background-handling": "Keep patterns under 8-12% opacity on mobile to preserve legibility and battery performance.",
+      "iconography": "Minimal line icons with soft rounded corners; occasional samurai/katana silhouette as brand accent."
+    },
+  
+    "components": {
+      "navbar": {
+        "type": "fixed",
+        "height": 56,
+        "background": "rgba(15,46,42,0.8)",
+        "backdropFilter": "blur(8px)",
+        "layout": "brand-left, actions-right",
+        "mobile-behavior": "collapsible or simple stacked links; use hamburger if > 3 links",
+        "interactions": ["touch-friendly spacing (min 44px tappable)", "active-section highlight"]
+      },
+      "hero": {
+        "layout": "vertical-center",
+        "content": ["H1", "subtitle", "primary CTA", "secondary CTA"],
+        "visuals": ["moon glow radial", "bamboo silhouettes layer", "fog overlay", "petal layer (canvas/lottie)"],
+        "cta-style": "primary: bamboo gradient button with katana-sweep hover; secondary: outlined glass button with brushstroke hover",
+        "accessibility": "H1 should be single line when possible; CTAs are high-contrast"
+      },
+      "service-card": {
+        "shape": "rounded card",
+        "background": "semi-transparent deep green",
+        "shadow": "card",
+        "hover": { "translateY": -8, "elevate": "elevated", "borderColor": "green-petal" },
+        "tap": { "scale": 0.995 },
+        "content": ["title", "short-desc", "micro-icon"],
+        "padding": "md"
+      },
+      "portfolio-frame": {
+        "visual": "thin silver frame with inner mock area, left vertical kanji label",
+        "embed-options": ["iframe", "screenshot fallback"],
+        "mobile-behavior": "iframe height ~180-220px; use fullscreen preview on tap",
+        "fallback": "if X-Frame blocked, present screenshot with link 'Open demo'",
+        "interactions": ["tap -> open modal full-preview (touch drag to dismiss)"]
+      },
+      "gallery": {
+        "layout": "masonry-like grid for posts",
+        "behavior": "tapping image opens full-screen modal with swipe, pinch to zoom",
+        "placeholder": "use lightweight blurred placeholder while loading",
+        "lazyLoad": true
+      },
+      "pricing-card": {
+        "layout": "stacked list with price badge",
+        "accessibility": "price as semantic heading",
+        "cta": "select / contact",
+        "interaction": "expand to show details on tap"
+      },
+      "contact-form": {
+        "fields": ["name", "email", "message", "pack-select (optional)", "consent-checkbox"],
+        "validation": { "required": ["name","email","message"], "emailFormat": true },
+        "submit": "primary bamboo button",
+        "success-behavior": "toast + optional redirect",
+        "mobile-behavior": "keyboard-aware layout, push form into view when field focused"
+      },
+      "footer": {
+        "content": ["copyright", "micro-links", "privacy"],
+        "visual": "compact + dark",
+        "mobile-behavior": "single column, center aligned"
+      }
+    },
+  
+    "animationSystem": {
+      "philosophy": "Many coordinated, mobile-optimized animations with minimal repaint cost. Favor transforms & opacity, avoid heavy layout thrashing. Include sensible reduced-motion fallbacks.",
+      "globalSettings": {
+        "defaultDuration": "380ms",
+        "defaultEasing": "cubic-bezier(.2,.9,.3,1)",
+        "reducedMotionQuery": "(prefers-reduced-motion: reduce)",
+        "useWillChange": true,
+        "hardwareAccelerate": true
+      },
+      "animations": {
+        "fogDrift": {
+          "type": "translate + blur",
+          "properties": ["translateX","translateY","filter:blur"],
+          "duration": "18000ms",
+          "easing": "linear",
+          "loop": "infinite",
+          "trigger": "page-load",
+          "mobileNotes": "very low opacity; GPU-accelerate via transform"
+        },
+        "petalFall": {
+          "type": "canvas-particle",
+          "properties": ["position","rotation","opacity"],
+          "frameRateBudget": "low",
+          "countAdaptive": {
+            "xs": 6,
+            "sm": 10,
+            "md": 14,
+            "lg": 20
+          },
+          "duration": "continuous",
+          "trigger": "page-load",
+          "mobileNotes": "reduce count on low-memory devices; use requestAnimationFrame throttle"
+        },
+        "katanaSweep": {
+          "type": "pseudo-element translate reveal",
+          "properties": ["transform: translateX","opacity"],
+          "duration": "500ms",
+          "easing": "cubic-bezier(.2,.9,.3,1)",
+          "trigger": "hover / tap",
+          "mobileNotes": "on mobile, trigger on tap-down and release; also run on focus for accessibility"
+        },
+        "cardLift": {
+          "type": "transform",
+          "properties": ["translateY","box-shadow"],
+          "duration": "280ms",
+          "easing": "cubic-bezier(.2,.9,.3,1)",
+          "trigger": "hover / touchstart",
+          "mobileNotes": "use small translate and immediate bounce; use :active for tactile feedback"
+        },
+        "brushStrokeReveal": {
+          "type": "mask / clip-path wipe",
+          "properties": ["clip-path","opacity"],
+          "duration": "520ms",
+          "easing": "ease-out",
+          "trigger": "scroll into view",
+          "mobileNotes": "use simpler opacity + translate fallback on low-power devices"
+        },
+        "parallaxSmall": {
+          "type": "transform",
+          "properties": ["translate3d"],
+          "duration": "interactive",
+          "trigger": "pointer/mousemove",
+          "mobileNotes": "on touch devices, use slow response to deviceorientation or ignore to save battery"
+        },
+        "modalOpen": {
+          "type": "scale + fade",
+          "properties": ["transform: scale","opacity"],
+          "duration": "260ms",
+          "easing": "cubic-bezier(.16,.84,.24,1)",
+          "trigger": "tap",
+          "mobileNotes": "use translateY for bottom-sheet style on very small viewports"
+        },
+        "scrollProgress": {
+          "type": "width transform",
+          "properties": ["width"],
+          "duration": "interactive",
+          "trigger": "scroll",
+          "mobileNotes": "throttle updates, avoid continuous layout changes"
+        }
+      },
+      "sequences": {
+        "heroEntrance": [
+          { "anim": "fogDrift", "start": "page-load" },
+          { "anim": "petalFall", "start": "page-load", "delay": 0 },
+          { "anim": "brushStrokeReveal", "start": "page-load", "target": "heroTitle", "delay": 80 },
+          { "anim": "parallaxSmall", "start": "user-interaction" }
+        ],
+        "portfolioReveal": [
+          { "anim": "brushStrokeReveal", "start": "scroll", "stagger": 80 },
+          { "anim": "cardLift", "start": "hover/tap", "stagger": 60 }
+        ]
+      }
+    },
+  
+    "accessibility": {
+      "reducedMotion": {
+        "behavior": "if prefers-reduced-motion, disable continuous particle & fog animations; replace with subtle static texture and fade-ins only.",
+        "cssQuery": "(prefers-reduced-motion: reduce)"
+      },
+      "colorContrast": {
+        "goal": "AA for body, AAA for headings where possible",
+        "notes": "use fog-mist for primary text on deep-pine, ensure CTA text is high-contrast"
+      },
+      "touchTargets": {
+        "minSize": 44,
+        "paddingRecommendations": "use generous vertical spacing for CTAs"
+      }
+    },
+  
+    "performance": {
+      "guidelines": [
+        "Use canvas or Lottie for particle/petal animations (canvas preferred for tiny workloads).",
+        "Limit active animations on low-memory devices; dynamically reduce particle count; detect battery saver / data saver.",
+        "Use transform & opacity; avoid animating layout properties (width/height/left/top).",
+        "Lazy-load iframes and gallery images; provide lightweight placeholders."
+      ],
+      "recommendedLibraries": {
+        "lightweight": ["lottie-web", "micro-canvas-particles (custom)"],
+        "avoid": ["heavy animation frameworks on mobile unless required"]
+      }
+    },
+  
+    "implementationHints": {
+      "cssSnippets": {
+        "btnKatana": ".btn-primary::before { content:''; position:absolute; inset:0; transform:skewX(-18deg) translateX(-120%); transition:transform .5s cubic-bezier(.2,.9,.3,1); } .btn-primary:active::before, .btn-primary:hover::before { transform: skewX(-18deg) translateX(60%); }",
+        "fogLayer": ".fog { position:absolute; inset:0; filter: blur(14px); opacity:0.14; transform: translateZ(0); animation: fogDrift 18s linear infinite; } @keyframes fogDrift { 0% { transform: translateX(-10%) } 50% { transform: translateX(10%) } 100% { transform: translateX(-10%) } }",
+        "reducedMotion": "@media (prefers-reduced-motion: reduce) { .petal-canvas, .fog { animation: none !important; opacity: 0.02; } }"
+      },
+      "iframeFallback": "Detect X-Frame-Options. If blocked, show screenshot + CTA to 'Open demo' (target=_blank) and optionally record click for analytics.",
+      "modalBehavior": "Use bottom-sheet modal for <480px. Full-screen modal for >=480px. Dismiss via swipe-down or close button."
+    },
+  
+    "examples": {
+      "heroProps": {
+        "title": "We Forge Digital Experiences",
+        "subtitle": "Websites • Apps • Instagram Growth — Precise. Elegant. Powerful.",
+        "primaryCTA": { "label": "Start Your Journey", "action": "/contact" },
+        "secondaryCTA": { "label": "View Our Work", "action": "#portfolio" }
+      },
+      "pricingExample": [
+        {
+          "name": "Website Pack",
+          "price": 100,
+          "items": ["design","coding","hosting","1st month maintenance included","$20/month afterward"]
+        },
+        {
+          "name": "Instagram Pack",
+          "price": 50,
+          "items": ["30 posts","30 stories","brand-based content"]
+        }
+      ]
+    },
+  
+    "cursorIntegrationHints": {
+      "intent": "Provide Cursor with these tokens so it can generate UI components, CSS, and microcopy consistent with the Samurai Forest theme for mobile web.",
+      "promptsSuggested": [
+        "Generate a mobile hero section (H1, subtitle, 2 CTAs) using the Samurai Forest tokens; include accessible markup and inline animation attributes.",
+        "Create a portfolio item component with iframe fallback and a modal for full-screen preview.",
+        "Render the pricing grid optimized for mobile: stack cards, with expandable details on tap."
+      ],
+      "cursorFlags": {
+        "mobileFirst": true,
+        "designTokensSource": "this-json",
+        "preferCanvasForParticles": true
+      }
+    }
+  }
+  

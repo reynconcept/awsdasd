@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reynconcept — Digital Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-text">reynconcept</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="fog-layer"></div>
+        <canvas class="petal-canvas" id="petalCanvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title">We Forge Digital Experiences</h1>
+            <p class="hero-subtitle">Websites • Apps • Instagram Growth — Precise. Elegant. Powerful.</p>
+            <div class="hero-ctas">
+                <a href="#contact" class="btn btn-primary">Start Your Journey</a>
+                <a href="#work" class="btn btn-secondary">View Our Work</a>
+            </div>
+            <div class="hero-social">
+                <a href="https://instagram.com/reynconcept" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+                    <span>📸</span> @reynconcept
+                </a>
+            </div>
+        </div>
+        <div class="bamboo-silhouettes"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">What We Do</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon icon-web"></div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-desc">Custom websites built with precision and modern technologies. Mobile-first, fast, and beautiful.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon icon-mobile"></div>
+                    <h3 class="service-title">Mobile Apps</h3>
+                    <p class="service-desc">Native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon icon-desktop"></div>
+                    <h3 class="service-title">Desktop Apps</h3>
+                    <p class="service-desc">Cross-platform desktop applications for Windows, macOS, and Linux with modern UI/UX.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon icon-instagram"></div>
+                    <h3 class="service-title">Instagram Management</h3>
+                    <p class="service-desc">Strategic content creation, posting schedules, and growth strategies to build your brand presence on Instagram.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon icon-design"></div>
+                    <h3 class="service-title">Brand Design</h3>
+                    <p class="service-desc">Complete visual identity systems that capture your brand's essence and resonate with your audience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work/Portfolio Section -->
+    <section class="work-section" id="work">
+        <div class="container">
+            <h2 class="section-title">Our Work</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-frame">
+                    <div class="frame-label">作品</div>
+                    <div class="frame-content">
+                        <div class="portfolio-thumbnail-container">
+                            <div class="portfolio-thumbnail">
+                                <div class="thumbnail-overlay">
+                                    <span class="thumbnail-text">Car Website</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Greenwave Motors</h3>
+                            <p class="portfolio-desc">Electric Car Dealership Website</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Web Development</span>
+                                <span class="tag">Mobile-First</span>
+                                <span class="tag">E-commerce</span>
+                            </div>
+                            <button class="btn-view-demo" data-url="https://greenwavemotors.com/" data-title="Greenwave Motors" data-desc="Electric Car Dealership Website">View Full Preview</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Post Designs</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image-container">
+                        <div class="gallery-placeholder">
+                            <span class="placeholder-text">Post Design 1</span>
+                        </div>
+                        <img src="shoe product 1-01.png" alt="Instagram Post Design 1" class="gallery-image" loading="lazy">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image-container">
+                        <div class="gallery-placeholder">
+                            <span class="placeholder-text">Post Design 2</span>
+                        </div>
+                        <img src="https://via.placeholder.com/400x500/2B7A6A/E7F3EE?text=Post+Design+2" alt="Instagram Post Design 2" class="gallery-image" loading="lazy">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image-container">
+                        <div class="gallery-placeholder">
+                            <span class="placeholder-text">Post Design 3</span>
+                        </div>
+                        <img src="https://via.placeholder.com/400x400/2B7A6A/E7F3EE?text=Post+Design+3" alt="Instagram Post Design 3" class="gallery-image" loading="lazy">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image-container">
+                        <div class="gallery-placeholder">
+                            <span class="placeholder-text">Post Design 4</span>
+                        </div>
+                        <img src="https://via.placeholder.com/400x600/2B7A6A/E7F3EE?text=Post+Design+4" alt="Instagram Post Design 4" class="gallery-image" loading="lazy">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image-container">
+                        <div class="gallery-placeholder">
+                            <span class="placeholder-text">Post Design 5</span>
+                        </div>
+                        <img src="https://via.placeholder.com/400x400/2B7A6A/E7F3EE?text=Post+Design+5" alt="Instagram Post Design 5" class="gallery-image" loading="lazy">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image-container">
+                        <div class="gallery-placeholder">
+                            <span class="placeholder-text">Post Design 6</span>
+                        </div>
+                        <img src="https://via.placeholder.com/400x500/2B7A6A/E7F3EE?text=Post+Design+6" alt="Instagram Post Design 6" class="gallery-image" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="price-badge">
+                        <span class="price-amount">$100</span>
+                        <span class="price-period">one-time</span>
+                    </div>
+                    <h3 class="pricing-title">Website Pack</h3>
+                    <ul class="pricing-features">
+                        <li>Website design</li>
+                        <li>Website code</li>
+                        <li>Website host</li>
+                        <li>1st month maintenance included</li>
+                        <li>$20/month maintenance afterward</li>
+                    </ul>
+                    <button class="btn btn-primary pricing-cta" data-pack="website">Select Pack</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="price-badge">
+                        <span class="price-amount">$50</span>
+                        <span class="price-period">one-time</span>
+                    </div>
+                    <h3 class="pricing-title">Instagram Pack</h3>
+                    <ul class="pricing-features">
+                        <li>30 Instagram posts</li>
+                        <li>Based on our current designs</li>
+                        <li>Posts based on your products/services</li>
+                        <li>30 Instagram stories</li>
+                        <li>Stories related to daily posts</li>
+                    </ul>
+                    <button class="btn btn-primary pricing-cta" data-pack="instagram">Select Pack</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="price-badge">
+                        <span class="price-amount">$80</span>
+                        <span class="price-period">one-time</span>
+                    </div>
+                    <h3 class="pricing-title">Instagram Pro Pack</h3>
+                    <ul class="pricing-features">
+                        <li>15 unique posts per month</li>
+                        <li>Made specifically to your liking</li>
+                        <li>15 premium stories</li>
+                        <li>Stories about the posts</li>
+                        <li>Premium quality content</li>
+                    </ul>
+                    <button class="btn btn-primary pricing-cta" data-pack="instagram-pro">Select Pack</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="price-badge">
+                        <span class="price-amount">$120</span>
+                        <span class="price-period">one-time</span>
+                    </div>
+                    <h3 class="pricing-title">Website Pro Pack</h3>
+                    <ul class="pricing-features">
+                        <li>Web design</li>
+                        <li>Web coding</li>
+                        <li>Web hosting</li>
+                        <li>2 months free maintenance</li>
+                        <li>$20/month maintenance afterward</li>
+                        <li>E-commerce features</li>
+                        <li>Shopping cart & purchases</li>
+                    </ul>
+                    <button class="btn btn-primary pricing-cta" data-pack="website-pro">Select Pack</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/mnnwjpvg" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="pack">Select Pack (Optional)</label>
+                    <select id="pack" name="pack">
+                        <option value="">None</option>
+                        <option value="website">Website Pack</option>
+                        <option value="instagram">Instagram Pack</option>
+                        <option value="instagram-pro">Instagram Pro Pack</option>
+                        <option value="website-pro">Website Pro Pack</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">I agree to be contacted regarding my inquiry</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">© 2025 reynconcept. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://instagram.com/reynconcept" target="_blank" rel="noopener noreferrer" class="instagram-link">
+                        <span>📸</span> Instagram
+                    </a>
+                    <a href="#privacy">Privacy</a>
+                    <a href="#terms">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Modal -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="gallery-modal-content">
+            <button class="gallery-modal-close" id="galleryModalClose" aria-label="Close gallery">&times;</button>
+            <img class="gallery-modal-image" id="galleryModalImage" src="" alt="Gallery image">
+        </div>
+    </div>
+
+    <!-- Modal for Portfolio Previews -->
+    <div class="modal" id="portfolioModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
